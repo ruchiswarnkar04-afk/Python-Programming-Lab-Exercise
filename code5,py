@@ -1,0 +1,28 @@
+# Program to separate elements of a mixed list based on datatype
+
+# Given mixed list
+mixed_list = [10, 3.5, "Hello", True, 7, "World", 2.8, False]
+
+# Create empty lists for each datatype
+int_list = []
+float_list = []
+str_list = []
+bool_list = []
+
+# Iterate through the mixed list
+for item in mixed_list:
+    if type(item) == int:
+        int_list.append(item)
+    elif type(item) == float:
+        float_list.append(item)
+    elif type(item) == str:
+        str_list.append(item)
+    elif type(item) == bool:
+        bool_list.append(item)
+
+# Display results
+print("Original List:", mixed_list)
+print("Integer List:", int_list)
+print("Float List:", float_list)
+print("String List:", str_list)
+print("Boolean List:", bool_list)
